@@ -1,0 +1,40 @@
+{
+  "identifier": "1",
+  "nonRenewingSubscriptions": [],
+  "products": [],
+  "settings": {},
+  "subscriptionGroups": [
+    {
+      "id": "21000000",
+      "localizations": [],
+      "name": "Earlyriser Pro",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "1.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "2100001",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "Seasonal sunrise-time comparison chart",
+              "displayName": "Earlyriser Pro",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "com.shimondeitel.sunrisealarmlog.pro.monthly",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Earlyriser Pro Monthly",
+          "subscriptionGroupID": "21000000",
+          "type": "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}
